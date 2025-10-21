@@ -1,0 +1,204 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo-and-text{
+    align-items: center;
+    display: flex;
+    font-size: medium;
+    font-weight: 800;
+    color: #026c8f;
+    background: rgb(255, 255, 255);
+    box-shadow: #00abe4;
+    box-sizing: border-box;
+    border-color: #00abe4;
+    display: flex;
+    padding: 0 0 0 550px;
+    padding-block: 10px;
+    flex-wrap: wrap;
+    
+}
+.main-logo-icon{
+    width: 60px;
+    height: 60px;
+}
+.logo-text{
+    font-size: 1.8rem;
+    font-weight: 800;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 15px;
+}
+.logo-text li{
+    color: #015672;
+    list-style: none;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+/* back buttom */
+.back-buttom{
+    display: flex;
+    width: 100px;
+    height: 50px;
+    margin-left: 30px;
+    margin-top: 15px;
+    color: #00abe4;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: 2px solid;
+    padding-left: 10px;
+    position: absolute;
+    top: 0.5%;
+}
+.back-buttom img{
+    width: 40px;
+    padding-right: 10px;
+}
+.back-buttom:hover{
+    background: #f1f1f1;
+}
+/* booking form */
+.booking-form-container{
+    width: 600px;
+    height: 550px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+    border-radius: 30px;
+    text-align: center;
+    margin-left: 30px;
+    padding-top: 40px;
+    align-items: center;
+    background: #026c8f;
+    
+}
+.booking-form{
+    text-align:start;
+    margin-left: 150px;
+    width: 300px;
+}
+.name{
+    padding-top: 20px;
+    font-weight: 500;
+    color: white;
+}
+.name input{
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    color: #005c7a;
+    padding-left: 10px; 
+}
+.name ::placeholder{
+    color: #04516b79;
+}
+.email{
+    padding-top: 10px;
+    font-weight: 500;
+    color: white;
+}
+.email input{
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    color: #04516b79;
+    padding-left: 10px;
+}
+.email ::placeholder{
+    color: #04516b79;
+}
+.checkin{
+    padding-top: 10px;
+    font-weight: 500;
+    color: white;
+}
+.checkin input{
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    color: #005c7a;
+    padding-left: 10px;
+}
+.checkout{
+    font-weight: 500;
+    color: white;
+}
+.checkout input{
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    color: #005c7a;
+    padding-left: 10px;
+}
+.guests{
+    font-weight: 500;
+    color: white;
+}
+.guests input{
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    color: #005c7a;
+    padding-left: 10px;;
+}
+.roomtype{
+    padding-top: 10px;
+    font-weight: 500;
+    color: white;
+}
+.roomtype select{
+    border: none;
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+    color: #005c7a;
+    padding-left: 10px;
+}
+button{
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    width: 150px;
+    height: 50px;
+    color: #04516b;
+    font-weight: 800;
+    color: 026c8f;  
+}
+button:hover{
+    background: #e4e3e3;
+    cursor: pointer;
+}
+.checkandconfirm{
+    width: 600px;
+    height: 550px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+    border-radius: 30px;
+    text-align: center;
+    margin-left: 30px;
+    padding-top: 40px;
+    background: #026c8f;
+}
+#userdata{
+    display: none;
+    padding-top: 35px;
+    margin-left: 150px;
+    width: 400px;
+    height: 350px;
+    text-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#confirmbutton{
+    display: none;
+    margin-left: 220px;
+}
+.box{
+    display: flex;
+}

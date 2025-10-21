@@ -1,0 +1,376 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+                /* navigation bar */
+.nav-list-bar{
+    font-size: medium;
+    font-weight: 800;
+    color: #026c8f;
+    /* background:linear-gradient(45deg, rgb(255, 255, 255), rgb(0, 89, 255)); */
+    display: flex;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-block: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+.logo-and-text{
+    display: flex;
+    align-items: center;
+    padding-right: 500px;
+}
+.main-logo-icon{
+    width: 60px;
+    height: 60px;
+}
+.logo-text{
+    font-size: 1.8rem;
+    font-weight: 800;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 15px;
+}
+.logo-text li{
+    color: #015672;
+    list-style: none;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+.home{
+    font-size: 1.1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.home:hover{
+    color: #026c8f;
+    font-size: 1.4rem;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+    text-decoration: underline;
+}
+.about{
+    font-size: 1.1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.about:hover{
+    color: #026c8f;
+    font-size: 1.4rem;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+    text-decoration: underline;
+}
+.contact{
+    font-size: 1.1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.contact:hover{
+    color: #026c8f;
+    font-size: 1.4rem;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+    text-decoration: underline;
+}.sign-in{
+    font-size: 1.1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.sign-in:hover{
+    color: #026c8f;
+    font-size: 1.4rem;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+    text-decoration: underline;
+}
+                /* first page, main view */
+.background-image{
+    width: 100%;
+}
+.welcome-container{
+    align-items: center;
+    display: inline-block;
+    position: relative;
+}
+.welcome{
+    font-size: 6rem;
+    position: absolute;
+    padding: 10px;
+    top: 35%;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%,-50%);
+    color: #ffffff;
+    font-family: "Mogra", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 5px 0 #026c8f8a;
+}
+.main-tagline{
+    width: 100%;
+    font-size: 3rem;
+    position: absolute;
+    padding: 10px;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%,-50%);
+    color: #ffffff;
+    font-family: "Mogra", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 5px 0 #026c8f8a;
+    
+}
+.main-tagline:hover{
+    font-size: 5rem;
+    transition: 0.3s ease-in-out;
+}
+.content-below-welcome{
+    width: 100%;
+    font-size: 1rem;
+    position: absolute;
+    top: 95%;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%,-50%);
+    color: #026c8f;
+    background: white;
+    padding: 8px;
+    align-items: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI';
+    font-weight: 700;
+    font-style:normal;
+
+}
+                /* second page, beaches */
+.head-most-popular-beaches-in-myanmar{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.2rem;
+    padding: 25px;
+    color: #026c8f;
+}
+.head-most-popular-beaches-in-myanmar h6{
+    font-weight: 500;
+}
+.beach-container{
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 40px;
+}
+                /* Nagpali Beach */
+.ngapali-beach{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    width: 440px;
+    height: 410px;
+}
+.ngapali-beach img{
+    width: 390px;
+    height: auto;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.ngapali-beach img:hover{
+    width: 400px;
+}
+.ngapali-beach p{
+    text-wrap: auto;
+    text-align: left;
+    text-justify:auto;
+    width: 390px;
+    font-size: smaller;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+.ngapali-beach h3{
+    padding-top: 10px;
+    color: #015672;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+                /* ChaungThar Beach */
+.chaungthar-beach{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    width: 440px;
+    height: 410px;
+}
+.chaungthar-beach img{
+    width: 390px;
+    height: auto;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.chaungthar-beach img:hover{
+    width: 400px;
+}
+.chaungthar-beach p{
+    text-wrap: auto;
+    text-align: left;
+    text-justify:auto;
+    width: 390px;
+    font-size: smaller;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+.chaungthar-beach h3{
+    padding-top: 10px;
+    color: #015672;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+                /* Ngwe Saung Beach */
+.ngwesaung-beach{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    width: 440px;
+    height: 410px;
+}
+.ngwesaung-beach img{
+    width: 390px;
+    height: auto;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.ngwesaung-beach img:hover{
+    width: 400px;
+}
+.ngwesaung-beach p{
+    text-wrap: auto;
+    text-align: left;
+    text-justify:auto;
+    width: 390px;
+    font-size: smaller;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+.ngwesaung-beach h3{
+    padding-top: 10px;
+    color: #015672;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+                /* Maungmagan Beach */
+.maungmagan-beach{
+    display: flex;
+    padding-top: 20px;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    width: 440px;
+    height: 410px;
+}
+.maungmagan-beach img{
+    width: 390px;
+    height: auto;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.maungmagan-beach img:hover{
+    width: 400px;
+}
+.maungmagan-beach p{
+    text-wrap: auto;
+    text-align: left;
+    text-justify:auto;
+    width: 390px;
+    font-size: smaller;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+.maungmagan-beach h3{
+    padding-top: 10px;
+    color: #015672;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+                /* mergui archipelago Beach */
+.mergui-archipelago-beach{
+    display: flex;
+    padding-top: 20px;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    width: 440px;
+    height: 410px;
+}
+.mergui-archipelago-beach img{
+    width: 390px;
+    height: auto;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.mergui-archipelago-beach img:hover{
+    width: 400px;
+}
+.mergui-archipelago-beach p{
+    text-wrap: auto;
+    text-align: left;
+    text-justify:auto;
+    width: 390px;
+    font-size: smaller;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+.mergui-archipelago-beach h3{
+    padding-top: 10px;
+    color: #015672;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+                /* Kanthaya Beach */
+.kanthaya-beach{
+    display: flex;
+    padding-top: 20px;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    width: 440px;
+    height: 410px;
+}
+.kanthaya-beach img{
+    width: 390px;
+    height: auto;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.kanthaya-beach img:hover{
+    width: 400px;
+}
+.kanthaya-beach p{
+    text-wrap: auto;
+    text-align: left;
+    text-justify:auto;
+    width: 390px;
+    font-size: smaller;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+.kanthaya-beach h3{
+    padding-top: 10px;
+    color: #015672;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+                /* More Information */
+.contact-info{
+    background: #015672;
+    color: #ffffff;
+    width: 100%;
+    height: 300px;
+    text-align:center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.contact-info h3{
+    font-size: 1.5rem;
+    padding-bottom: 2px;
+}
+.contact-info img{
+    width: 1351px;
+    height: 100px;
+    opacity: 20%;
+
+}

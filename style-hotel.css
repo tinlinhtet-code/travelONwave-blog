@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo-and-text{
+    align-items: center;
+    display: flex;
+    font-size: medium;
+    font-weight: 800;
+    color: #026c8f;
+    background: rgb(255, 255, 255);
+    box-shadow: #00abe4;
+    box-sizing: border-box;
+    border-color: #00abe4;
+    display: flex;
+    padding: 0 0 0 550px;
+    padding-block: 10px;
+    flex-wrap: wrap;
+    
+}
+.main-logo-icon{
+    width: 60px;
+    height: 60px;
+}
+.logo-text{
+    font-size: 1.8rem;
+    font-weight: 800;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 15px;
+}
+.logo-text li{
+    color: #015672;
+    list-style: none;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+/* back buttom */
+.back-buttom{
+    display: flex;
+    width: 100px;
+    height: 50px;
+    margin-left: 30px;
+    margin-top: 15px;
+    color: #00abe4;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: 2px solid;
+    padding-left: 10px;
+    position: absolute;
+    top: 0.5%;
+}
+.back-buttom img{
+    width: 40px;
+    padding-right: 10px;
+}
+.back-buttom:hover{
+    background: #f1f1f1;
+}
+.ngapali-beach-hotel{
+    width: 100%;
+}
+.ngapali-main-head{
+    font-size: 4rem;
+    position: absolute;
+    padding: 10px;
+    top: 40%;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%,-50%);
+    color: #ffffff;
+    font-family: "Mogra", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 5px 0 #026c8f8a;
+
+}
+.ngapali-main-head h5{
+    font-size: 2rem;
+    width: 1300px;
+    font-weight: 100;
+}
+.ngapali-main-head h5:hover{
+    font-size: 2.5rem;
+    transition: 0.3s ease-in-out;
+}
+/* hotels-ngapali */
+.hotels-ngapali{
+    display: flex;
+    top: 65%;
+    position: absolute;
+    padding-left: 230px;
+}
+/* HOTEL, hotel-amata */
+.hotel-amata{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    width: 440px;
+    height: 410px;
+    padding-right: 100px;
+
+}
+.hotel-amata img{
+    width: 390px;
+    height: auto;
+    border: 10px solid whitesmoke;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.hotel-amata img:hover{
+    width: 400px;
+}
+.hotel-amata p{
+    text-wrap: auto;
+    text-align: left;
+    text-justify:auto;
+    width: 390px;
+    font-size: smaller;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+.hotel-amata h5{
+    font-size: 1.2rem;
+    padding-top: 5px;
+    color: #015672;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* HOTEL, hotel-bayview */
+.hotel-bayview{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    width: 440px;
+    height: 410px;
+    padding-left: 100px;
+
+}
+.hotel-bayview img{
+    width: 390px;
+    height: auto;
+    border: 10px solid whitesmoke;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.hotel-bayview img:hover{
+    width: 400px;
+}
+.hotel-bayview p{
+    text-wrap: auto;
+    text-align: left;
+    text-justify:auto;
+    width: 390px;
+    font-size: smaller;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+.hotel-bayview h5{
+    font-size: 1.2rem;
+    padding-top: 5px;
+    color: #015672;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
